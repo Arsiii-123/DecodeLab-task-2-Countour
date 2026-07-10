@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contour — Plan trails, not guesswork</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="wrap nav">
+            <a href="#top" class="logo">
+                <svg class="logo-mark" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="13" cy="13" r="12" stroke="#8FBF7F" stroke-width="1.4" />
+                    <circle cx="13" cy="13" r="7.5" stroke="#8FBF7F" stroke-width="1.4" />
+                    <circle cx="13" cy="13" r="2.4" fill="#C97B4A" />
+                </svg>
+                Contour
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#features">Features</a>
+                <a href="#routes">Routes</a>
+                <a href="#stories">Stories</a>
+                <a href="#get-started">Pricing</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#get-started" class="btn btn-primary nav-cta">Start planning</a>
+                <button class="menu-btn" popovertarget="mobile-menu" aria-label="Open menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu" popover="auto">
+        <div class="mm-head">
+            <span class="logo">Contour</span>
+            <button class="menu-btn" popovertarget="mobile-menu" popovertargetaction="hide" aria-label="Close menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="4" y1="4" x2="20" y2="20" />
+                    <line x1="20" y1="4" x2="4" y2="20" />
+                </svg>
+            </button>
+        </div>
+        <nav class="mm-links" aria-label="Mobile">
+            <a href="#features" popovertarget="mobile-menu" popovertargetaction="hide">Features</a>
+            <a href="#routes" popovertarget="mobile-menu" popovertargetaction="hide">Routes</a>
+            <a href="#stories" popovertarget="mobile-menu" popovertargetaction="hide">Stories</a>
+            <a href="#get-started" popovertarget="mobile-menu" popovertargetaction="hide">Pricing</a>
+        </nav>
+        <a href="#get-started" class="btn btn-primary mm-cta" popovertarget="mobile-menu"
+            popovertargetaction="hide">Start planning</a>
+    </div>
+
+    <main id="top">
+
+        <section class="hero">
+            <div class="topo-bg"></div>
+            <div class="wrap hero-grid">
+                <div>
+                    <span class="eyebrow">// route planning, rebuilt</span>
+                    <h1>Plan the trail. <em>Not</em> the guesswork.</h1>
+                    <p class="lead">Contour turns raw elevation data into routes you can actually trust — grade
+                        warnings, water sources, and exit points, mapped before your boots hit dirt.</p>
+                    <div class="hero-actions">
+                        <a href="#get-started" class="btn btn-primary">Start planning free</a>
+                        <a href="#features" class="btn btn-ghost">See how it works</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat"><b>42K+</b><span>ROUTES MAPPED</span></div>
+                        <div class="stat"><b>190K</b><span>TOTAL KM LOGGED</span></div>
+                        <div class="stat"><b>4.9/5</b><span>TRAIL RATING</span></div>
+                    </div>
+                </div>
+
+                <div class="elevation">
+                    <span class="elevation-tag">ELEVATION PROFILE — 14.2 KM</span>
+                    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
+                        <defs>
+                            <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#8FBF7F" stop-opacity="0.35" />
+                                <stop offset="100%" stop-color="#8FBF7F" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <path
+                            d="M0,230 L30,210 L60,220 L90,150 L120,170 L150,90 L180,110 L210,60 L240,95 L270,140 L300,120 L330,180 L360,160 L400,200 L400,300 L0,300 Z"
+                            fill="url(#fillGrad)" />
+                        <path
+                            d="M0,230 L30,210 L60,220 L90,150 L120,170 L150,90 L180,110 L210,60 L240,95 L270,140 L300,120 L330,180 L360,160 L400,200"
+                            fill="none" stroke="#8FBF7F" stroke-width="2.5" stroke-linejoin="round"
+                            stroke-linecap="round" />
+                        <circle cx="210" cy="60" r="4.5" fill="#C97B4A" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <hr class="wrap divider">
+
+        <section id="features">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="eyebrow">// what contour does</span>
+                    <h2>Everything between trailhead and summit.</h2>
+                    <p>Three tools, one map — built for the parts of a hike that plans usually skip.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M9 20l-5-2V4l5 2 6-2 5 2v14l-5-2-6 2z" />
+                                <path d="M9 6v14M15 4v14" />
+                            </svg>
+                        </div>
+                        <h3>Grade-aware routing</h3>
+                        <p>Set a max climb rate and Contour reroutes around anything steeper — no more surprise
+                            scrambles.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 3" />
+                            </svg>
+                        </div>
+                        <h3>Live water &amp; exits</h3>
+                        <p>Crowd-verified water sources and bail-out points overlaid directly on your elevation profile.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z" />
+                            </svg>
+                        </div>
+                        <h3>Offline-first maps</h3>
+                        <p>Every route downloads fully — contour lines, waypoints, and all — before you lose signal.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="wrap divider">
+
+        <section id="routes">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="eyebrow">// trending this week</span>
+                    <h2>Routes the community is logging.</h2>
+                </div>
+
+                <div class="route-list">
+                    <div class="route-card">
+                        <div class="route-name"><b>Ridgeback Traverse</b><span>Cascade Foothills</span></div>
+                        <div class="route-meta"><span><strong>18.4</strong> km</span><span><strong>+1,120</strong>
+                                m</span><span><strong>6h 40m</strong></span></div>
+                        <span class="route-tag">STRENUOUS</span>
+                    </div>
+                    <div class="route-card">
+                        <div class="route-name"><b>Willow Creek Loop</b><span>Northern Basin</span></div>
+                        <div class="route-meta"><span><strong>7.1</strong> km</span><span><strong>+240</strong>
+                                m</span><span><strong>2h 05m</strong></span></div>
+                        <span class="route-tag">EASY</span>
+                    </div>
+                    <div class="route-card">
+                        <div class="route-name"><b>Granite Saddle Out-and-Back</b><span>High Divide</span></div>
+                        <div class="route-meta"><span><strong>12.9</strong> km</span><span><strong>+860</strong>
+                                m</span><span><strong>4h 30m</strong></span></div>
+                        <span class="route-tag">MODERATE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="band" id="stories">
+            <div class="wrap band-inner">
+                <div>
+                    <span class="eyebrow">// from the community</span>
+                    <p class="quote">"The grade warning kept us off a scramble we weren't equipped for — first app
+                        that's actually saved us a bad call."</p>
+                    <p class="quote-by">— Priya N., 340 routes logged</p>
+                </div>
+                <a href="#get-started" class="btn btn-ghost">Read more stories</a>
+            </div>
+        </div>
+
+        <section class="cta-section" id="get-started">
+            <div class="wrap">
+                <div class="cta-box">
+                    <span class="eyebrow">// free to start</span>
+                    <h2>Your next trail is already mapped.</h2>
+                    <p>Create an account and plan your first route in under two minutes. No card required.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn btn-primary">Create free account</a>
+                        <a href="#" class="btn btn-ghost">View sample map</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo">Contour</span>
+                    <p>Route planning for hikers who read the elevation line before the trailhead sign.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#routes">Routes</a>
+                    <a href="#get-started">Pricing</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Trail guides</a>
+                    <a href="#">Safety</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Contour. All rights reserved.</span>
+                <span>Built mobile-first · 480 / 768 / 1024 breakpoints</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
